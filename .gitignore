@@ -1,0 +1,7 @@
+# RideEG Platform
+
+rideg-platform/
+├── project/     ← Django backend (multi-tenant, REST + WebSocket)
+└── mobile/      ← Flutter app (rider + driver)
+
+See README.md in each subdirectory for setup instructions.
